@@ -1,0 +1,5 @@
+# Created at 2026-02-12T09:22:30.740
+Boot Manifest-JAR contains absolute paths in classpath 'H:\PROJECT\Capstone_Project_Amazon\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <test name="CucumberTests">
+        <classes>
+            <class name="runners.TestRunner1"/>
+            <class name="runners.TestRunner2"/>
+            <class name="runners.TestRunner3"/>
+            <class name="runners.TestRunner4"/>
+            <class name="runners.TestRunner5"/>
+            <class name="runners.TestRunner6"/>
+          
+        </classes>
+    </test>
+</suite>
